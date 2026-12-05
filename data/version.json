@@ -1,6 +1,6 @@
 {
   "dataVersion": "2026-12-03T01:47:34.746681Z",
-  "syncedAt": "2026-12-04T16:07:13.958Z",
+  "syncedAt": "2026-12-05T16:27:45.983Z",
   "records": 3242,
   "pricedRecords": 679,
   "missingPrices": 2563,
@@ -8,11 +8,11 @@
   "communityPrices": 0,
   "manualPrices": 0,
   "categories": 85,
-  "previousRecords": 2522,
+  "previousRecords": 3242,
   "images": 1582,
   "imageCoverage": 48.8,
-  "imagesReused": 475,
-  "imagesFromFandom": 8,
+  "imagesReused": 483,
+  "imagesFromFandom": 0,
   "familyIconsMoved": 0,
   "duplicatesRemoved": 1111,
   "nonItemFamiliesRemoved": 20

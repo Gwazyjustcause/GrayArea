@@ -8130,6 +8130,7 @@
       "grid_size": "3x2",
       "manufacturer": "General Local",
       "sell_price": "$450",
+      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/01/Water_Pump_icon.png/revision/latest/scale-to-width-down/54?cb=20261214215248",
       "numeric_values": {
         "weight": {
           "value": 10,
@@ -8137,9 +8138,7 @@
         }
       },
       "price_status": "verified",
-      "price_source": "GZW wiki / game data",
-      "image": "https://gzw-data.dev/assets/items/hideout_materials/IS_Misc_WaterPump.webp",
-      "image_source": "matched-wiki-record"
+      "price_source": "GZW wiki / game data"
     }
   },
   {
@@ -8920,8 +8919,7 @@
           "value": 300,
           "unit": "m"
         }
-      },
-      "magnification": "1x"
+      }
     }
   },
   {
@@ -9000,7 +8998,6 @@
           "unit": "m"
         }
       },
-      "magnification": "1xx",
       "image": "https://gzw-data.dev/assets/items/sights/IS_Sight_AimpointAcroP2.webp",
       "image_source": "matched-wiki-record"
     }
@@ -9055,8 +9052,7 @@
           "value": 300,
           "unit": "m"
         }
-      },
-      "magnification": "1x"
+      }
     }
   },
   {
@@ -9389,7 +9385,6 @@
           "unit": "m"
         }
       },
-      "magnification": "2x",
       "image": "https://gzw-data.dev/assets/items/sights/IS_Sight_Holosun507cX2.webp",
       "image_source": "matched-wiki-record"
     }
@@ -9415,8 +9410,7 @@
           "value": 300,
           "unit": "m"
         }
-      },
-      "magnification": "1xx"
+      }
     }
   },
   {
@@ -9440,8 +9434,7 @@
           "value": 300,
           "unit": "m"
         }
-      },
-      "magnification": "1x"
+      }
     }
   },
   {
@@ -9487,8 +9480,7 @@
           "value": 300,
           "unit": "m"
         }
-      },
-      "magnification": "1x"
+      }
     }
   },
   {
@@ -9511,8 +9503,7 @@
           "value": 300,
           "unit": "m"
         }
-      },
-      "magnification": "1xx"
+      }
     }
   },
   {
@@ -9542,7 +9533,6 @@
           "unit": "m"
         }
       },
-      "magnification": "1xx",
       "image": "https://gzw-data.dev/assets/items/sights/IS_Sight_AxionKobraEkp1S03RedDotSight.webp",
       "image_source": "matched-wiki-record"
     }
@@ -9568,8 +9558,8 @@
           "unit": "m"
         }
       },
-      "magnification": "1x",
-      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/c/c4/EKP-8-18_ingame_reticle.png/revision/latest/scale-to-width-down/200?cb=20260227152926"
+      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/c/c4/EKP-8-18_ingame_reticle.png/revision/latest/scale-to-width-down/200?cb=20260227152926",
+      "image_source": "matched-wiki-record"
     }
   },
   {
@@ -9662,8 +9652,7 @@
           "value": 300,
           "unit": "m"
         }
-      },
-      "magnification": "1xx"
+      }
     }
   },
   {
@@ -9687,8 +9676,7 @@
           "value": 300,
           "unit": "m"
         }
-      },
-      "magnification": "2x"
+      }
     }
   },
   {
@@ -9739,8 +9727,8 @@
           "unit": "m"
         }
       },
-      "magnification": "1xx",
-      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/f/f2/OKP7_ingame_reticle.png/revision/latest/scale-to-width-down/200?cb=20251114142042"
+      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/f/f2/OKP7_ingame_reticle.png/revision/latest/scale-to-width-down/200?cb=20251114142042",
+      "image_source": "matched-wiki-record"
     }
   },
   {
@@ -9764,7 +9752,6 @@
           "unit": "m"
         }
       },
-      "magnification": "1xx",
       "image": "https://gzw-data.dev/assets/items/sights/IS_Sight_PiladP1x42.webp",
       "image_source": "matched-wiki-record"
     }
@@ -9812,7 +9799,6 @@
           "unit": "m"
         }
       },
-      "magnification": "2x",
       "image": "https://gzw-data.dev/assets/items/sights/IS_Sight_BelomoPk01Vs.webp",
       "image_source": "matched-wiki-record"
     }
@@ -9948,7 +9934,6 @@
           "unit": "m"
         }
       },
-      "magnification": "1xx",
       "image": "https://gzw-data.dev/assets/items/sights/IS_Sight_VortexViperRedDot.webp",
       "image_source": "matched-wiki-record"
     }
@@ -20875,6 +20860,29 @@
   {
     "dataset": "helmets",
     "raw": {
+      "name": "AMP-1 TP HC (Night Camo)",
+      "id": "amp-1-tp-hc-night-camo",
+      "type": "Helmet",
+      "weight": "1.68kg",
+      "grid_size": "2x2",
+      "sell_price": "$911",
+      "material": "Aramid",
+      "nij_class": "NIJ IIIA+",
+      "manufacturer": "Busch Protective",
+      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/af/AMP-1_TP_HC_%28Night_Camo%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20261205193108",
+      "numeric_values": {
+        "weight": {
+          "value": 1.68,
+          "unit": "kg"
+        }
+      },
+      "price_status": "verified",
+      "price_source": "GZW wiki / game data"
+    }
+  },
+  {
+    "dataset": "helmets",
+    "raw": {
       "name": "AMP-1 TP LC (Ranger Green)",
       "id": "amp-1-tp-lc-ranger-green",
       "type": "Helmet",
@@ -29834,9 +29842,7 @@
           "value": 10,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "???",
-      "caliber": ".45 ACP"
+      }
     }
   },
   {
@@ -29884,9 +29890,7 @@
           "value": -2,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "+1",
-      "caliber": "5.45x39mm"
+      }
     }
   },
   {
@@ -29910,9 +29914,7 @@
           "value": -2,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "+1",
-      "caliber": "5.45x39mm"
+      }
     }
   },
   {
@@ -29935,9 +29937,7 @@
           "value": -2,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "???",
-      "caliber": "5.45x39mm"
+      }
     }
   },
   {
@@ -30000,8 +30000,7 @@
           "value": -10,
           "unit": "%"
         }
-      },
-      "caliber": "7.62x39mm"
+      }
     }
   },
   {
@@ -30024,9 +30023,7 @@
           "unit": "%"
         }
       },
-      "reload_speed": "+2 %",
-      "size_change_vertical": "+1",
-      "caliber": "7.62x39mm"
+      "reload_speed": "+2 %"
     }
   },
   {
@@ -30051,9 +30048,7 @@
           "value": -2,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "+1",
-      "caliber": "7.62x39mm"
+      }
     }
   },
   {
@@ -30110,9 +30105,7 @@
           "unit": "%"
         }
       },
-      "reload_speed": "+2 %",
-      "size_change_vertical": "+1",
-      "caliber": "7.62x39mm"
+      "reload_speed": "+2 %"
     }
   },
   {
@@ -30137,8 +30130,7 @@
           "value": -2,
           "unit": "%"
         }
-      },
-      "caliber": "5.45x39mm"
+      }
     }
   },
   {
@@ -30163,9 +30155,7 @@
           "unit": "%"
         }
       },
-      "reload_speed": "+6 %",
-      "size_change_vertical": "+1",
-      "caliber": "7.62x39mm"
+      "reload_speed": "+6 %"
     }
   },
   {
@@ -30189,9 +30179,7 @@
           "unit": "%"
         }
       },
-      "reload_speed": "+6 %",
-      "size_change_vertical": "+1",
-      "caliber": "5.56x45mm NATO"
+      "reload_speed": "+6 %"
     }
   },
   {
@@ -30210,9 +30198,7 @@
           "value": 0.181,
           "unit": "kg"
         }
-      },
-      "size_change_vertical": "+1",
-      "caliber": "7.62x51mm NATO"
+      }
     }
   },
   {
@@ -30255,9 +30241,7 @@
           "value": 10,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "+1",
-      "caliber": "5.45x39mm"
+      }
     }
   },
   {
@@ -30339,9 +30323,7 @@
           "value": 10,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "+1",
-      "caliber": "5.56x45mm NATO .300 AAC Blackout"
+      }
     }
   },
   {
@@ -30568,8 +30550,7 @@
           "value": 0.22,
           "unit": "kg"
         }
-      },
-      "caliber": "5.45x39mm"
+      }
     }
   },
   {
@@ -30626,8 +30607,7 @@
           "value": 0.068,
           "unit": "kg"
         }
-      },
-      "caliber": ".45 ACP"
+      }
     }
   },
   {
@@ -30652,9 +30632,7 @@
           "value": 5,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "+1",
-      "caliber": ".300 BLK / 5.56x45mm 5.56x45mm NATO .300 AAC Blackout"
+      }
     }
   },
   {
@@ -30911,9 +30889,7 @@
           "unit": "%"
         }
       },
-      "reload_speed": "+0 %",
-      "size_change_vertical": "+1",
-      "caliber": "9x19mm"
+      "reload_speed": "+0 %"
     }
   },
   {
@@ -30937,9 +30913,7 @@
           "value": 10,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "+1",
-      "caliber": "9x19mm"
+      }
     }
   },
   {
@@ -31001,8 +30975,7 @@
           "value": 0.068,
           "unit": "kg"
         }
-      },
-      "caliber": ".45 ACP"
+      }
     }
   },
   {
@@ -31204,7 +31177,6 @@
           "unit": "%"
         }
       },
-      "caliber": "12 Gauge",
       "image": "https://gzw-data.dev/assets/items/magazines/IS_Mag_MossbergMag_6Rnd_12Gaug.webp",
       "image_source": "matched-wiki-record"
     }
@@ -31273,9 +31245,7 @@
           "value": 3,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "+1",
-      "caliber": "7.62x51mm NATO"
+      }
     }
   },
   {
@@ -31324,9 +31294,7 @@
           "value": 3,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "+1",
-      "caliber": "7.62x51mm NATO"
+      }
     }
   },
   {
@@ -31351,7 +31319,6 @@
           "unit": "%"
         }
       },
-      "caliber": "7.62x51mm NATO",
       "image": "https://gzw-data.dev/assets/items/magazines/IS_Mag_Remington700Aics_5Rnd_762x51.webp",
       "image_source": "matched-wiki-record"
     }
@@ -31402,8 +31369,7 @@
           "value": 2,
           "unit": "%"
         }
-      },
-      "caliber": "12 Gauge"
+      }
     }
   },
   {
@@ -31427,8 +31393,7 @@
           "value": -6,
           "unit": "%"
         }
-      },
-      "caliber": "12 Gauge"
+      }
     }
   },
   {
@@ -31453,8 +31418,7 @@
           "value": -5,
           "unit": "%"
         }
-      },
-      "caliber": "12 Gauge"
+      }
     }
   },
   {
@@ -31475,8 +31439,6 @@
         }
       },
       "reload_speed": "??? %",
-      "size_change_vertical": "???",
-      "caliber": "9x19mm",
       "image": "https://gzw-data.dev/assets/items/magazines/IS_Mag_BerettaM9A1_15Rnd_9x19.webp",
       "image_source": "matched-wiki-record"
     }
@@ -31504,7 +31466,6 @@
           "unit": "%"
         }
       },
-      "caliber": "9x19mm",
       "image": "https://gzw-data.dev/assets/items/magazines/IS_Mag_BerettaM9A1_30Rnd_9x19.webp",
       "image_source": "matched-wiki-record"
     }
@@ -31530,8 +31491,7 @@
           "value": 5,
           "unit": "%"
         }
-      },
-      "caliber": "7.62x54mm R"
+      }
     }
   },
   {
@@ -31551,7 +31511,6 @@
           "unit": "kg"
         }
       },
-      "caliber": "7.62x54mm R",
       "image": "https://gzw-data.dev/assets/items/magazines/IS_Mag_MosinInternalMagazine_5Rnd_762x54.webp",
       "image_source": "matched-wiki-record"
     }
@@ -31628,9 +31587,7 @@
           "value": 5,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "+1",
-      "caliber": "9x19mm"
+      }
     }
   },
   {
@@ -31695,8 +31652,7 @@
           "value": 0.1,
           "unit": "kg"
         }
-      },
-      "caliber": "4.6x30mm"
+      }
     }
   },
   {
@@ -31720,9 +31676,7 @@
           "value": 5,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "+1",
-      "caliber": "4.6x30mm"
+      }
     }
   },
   {
@@ -31746,9 +31700,7 @@
           "value": 10,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "+1",
-      "caliber": "4.6x30mm"
+      }
     }
   },
   {
@@ -31815,9 +31767,7 @@
           "value": -2,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "+1",
-      "caliber": "5.56x45mm NATO .300 AAC Blackout"
+      }
     }
   },
   {
@@ -31842,9 +31792,7 @@
           "value": 4,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "+1",
-      "caliber": "5.56x45mm NATO .300 AAC Blackout"
+      }
     }
   },
   {
@@ -31857,8 +31805,6 @@
       "sold_by": "Loot only",
       "manufacturer": "Magpull",
       "reload_speed": "+5 %",
-      "size_change_vertical": "+1",
-      "caliber": "5.56x45mm NATO .300 AAC Blackout",
       "numeric_values": {
         "weight": {
           "value": 0.441,
@@ -31956,8 +31902,7 @@
           "value": 0.185,
           "unit": "kg"
         }
-      },
-      "caliber": "7.62x39mm"
+      }
     }
   },
   {
@@ -31981,9 +31926,7 @@
           "value": 3,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "+1",
-      "caliber": "7.62x39mm"
+      }
     }
   },
   {
@@ -32007,8 +31950,7 @@
           "value": 6,
           "unit": "%"
         }
-      },
-      "caliber": "7.62x39mm"
+      }
     }
   },
   {
@@ -32028,9 +31970,7 @@
           "value": 0.068,
           "unit": "kg"
         }
-      },
-      "size_change_vertical": "+1",
-      "caliber": "5.56x45mm NATO .300 AAC Blackout"
+      }
     }
   },
   {
@@ -32055,9 +31995,7 @@
           "value": 4,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "+1",
-      "caliber": "5.56x45mm NATO .300 AAC Blackout"
+      }
     }
   },
   {
@@ -32193,8 +32131,7 @@
           "value": 0.216,
           "unit": "kg"
         }
-      },
-      "caliber": "7.62x54mm R"
+      }
     }
   },
   {
@@ -32218,9 +32155,7 @@
           "value": 4,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "+1",
-      "caliber": "7.62x54mm R"
+      }
     }
   },
   {
@@ -32264,8 +32199,7 @@
           "unit": "kg"
         }
       },
-      "reload_speed": "??? %",
-      "caliber": "7.62x25mm"
+      "reload_speed": "??? %"
     }
   },
   {
@@ -32335,9 +32269,7 @@
           "unit": "kg"
         }
       },
-      "reload_speed": "??? %",
-      "size_change_vertical": "???",
-      "caliber": "7.65mm Browning"
+      "reload_speed": "??? %"
     }
   },
   {
@@ -32361,9 +32293,7 @@
           "value": 5,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "???",
-      "caliber": "7.65mm Browning"
+      }
     }
   },
   {
@@ -35079,7 +35009,8 @@
           "unit": "kg"
         }
       },
-      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/61/Aimpoint_Acro_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306032302"
+      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/61/Aimpoint_Acro_inspect.png/revision/latest/scale-to-width-down/268?cb=20260306032302",
+      "image_source": "matched-wiki-record"
     }
   },
   {
@@ -38161,8 +38092,7 @@
           "value": 1,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "+1"
+      }
     }
   },
   {
@@ -38181,8 +38111,7 @@
           "value": 0.065,
           "unit": "kg"
         }
-      },
-      "size_change_vertical": "+1"
+      }
     }
   },
   {
@@ -38325,8 +38254,7 @@
           "value": 1,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "+1"
+      }
     }
   },
   {
@@ -38354,14 +38282,8 @@
         "ergonomics": {
           "value": 4,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 6,
-          "unit": "%"
         }
-      },
-      "weapon_handling": "+6 %",
-      "size_change_vertical": "+1"
+      }
     }
   },
   {
@@ -38531,14 +38453,8 @@
         "ergonomics": {
           "value": 2,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 6,
-          "unit": "%"
         }
-      },
-      "weapon_handling": "+6 %",
-      "size_change_vertical": "+1"
+      }
     }
   },
   {
@@ -38735,13 +38651,8 @@
         "ergonomics": {
           "value": 2,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 2,
-          "unit": "%"
         }
-      },
-      "weapon_handling": "+2 %"
+      }
     }
   },
   {
@@ -38810,9 +38721,7 @@
           "value": 3,
           "unit": "%"
         }
-      },
-      "buy_price": "$323",
-      "size_change_vertical": "+1"
+      }
     }
   },
   {
@@ -38823,11 +38732,9 @@
       "type": "Pistol Grip",
       "weight": "0.099 kg",
       "sold_by": "Gunny R.3",
-      "buy_price": "$323",
       "manufacturer": "Daniel Defense",
       "recoil_control": "+5 %",
       "ergonomics": "+3 %",
-      "size_change_vertical": "+1",
       "numeric_values": {
         "weight": {
           "value": 0.099,
@@ -39250,16 +39157,11 @@
           "value": 4,
           "unit": "%"
         },
-        "weapon_handling": {
-          "value": 2,
-          "unit": "%"
-        },
         "ergonomics": {
           "value": 2,
           "unit": "%"
         }
       },
-      "weapon_handling": "+2 %",
       "ergonomics": "+2 %"
     }
   },
@@ -39283,13 +39185,8 @@
         "ergonomics": {
           "value": 4,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 2,
-          "unit": "%"
         }
-      },
-      "weapon_handling": "+2 %"
+      }
     }
   },
   {
@@ -39312,9 +39209,7 @@
           "value": 5,
           "unit": "%"
         }
-      },
-      "buy_price": "$204",
-      "size_change_vertical": "+1"
+      }
     }
   },
   {
@@ -39366,8 +39261,6 @@
           "unit": "%"
         }
       },
-      "weapon_handling": "???? %",
-      "size_change_vertical": "+1",
       "image": "https://gzw-data.dev/assets/items/pistol_grips/IS_PistolGrip_TyrantMod.webp",
       "image_source": "matched-wiki-record"
     }
@@ -39382,9 +39275,7 @@
       "sold_by": "Loot only",
       "manufacturer": "????",
       "recoil_control": "???? %",
-      "weapon_handling": "???? %",
       "ergonomics": "???? %",
-      "size_change_vertical": "+1",
       "numeric_values": {
         "weight": {
           "value": 0.112,
@@ -39442,14 +39333,8 @@
         "recoil_control": {
           "value": 4,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 4,
-          "unit": "%"
         }
-      },
-      "weapon_handling": "+4 %",
-      "size_change_vertical": "+1"
+      }
     }
   },
   {
@@ -39462,9 +39347,6 @@
       "sold_by": "Loot only",
       "manufacturer": "Magpul",
       "recoil_control": "+4 %",
-      "weapon_handling": "+4 %",
-      "size_change_vertical": "+1",
-      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a1/MOE_AK%28FDE%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20260307190035",
       "numeric_values": {
         "weight": {
           "value": 0.088,
@@ -39478,7 +39360,9 @@
           "value": 4,
           "unit": "%"
         }
-      }
+      },
+      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/a/a1/MOE_AK%28FDE%29_inspect.png/revision/latest/scale-to-width-down/268?cb=20260307190035",
+      "image_source": "matched-wiki-record"
     }
   },
   {
@@ -39502,8 +39386,7 @@
           "value": 4,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "+1"
+      }
     }
   },
   {
@@ -39514,11 +39397,8 @@
       "type": "Pistol Grip",
       "weight": "0.080 kg",
       "sold_by": "Gunny R.2",
-      "buy_price": "$221",
       "manufacturer": "Magpul",
       "recoil_control": "+4 %",
-      "size_change_vertical": "+1",
-      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/9/9d/MOE_Grip%28FDE%29_inspect.png/revision/latest?cb=20250620111242",
       "numeric_values": {
         "weight": {
           "value": 0.08,
@@ -39528,7 +39408,9 @@
           "value": 4,
           "unit": "%"
         }
-      }
+      },
+      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/9/9d/MOE_Grip%28FDE%29_inspect.png/revision/latest?cb=20250620111242",
+      "image_source": "matched-wiki-record"
     }
   },
   {
@@ -39637,8 +39519,7 @@
           "value": 0.093,
           "unit": "kg"
         }
-      },
-      "size_change_vertical": "+1"
+      }
     }
   },
   {
@@ -39665,14 +39546,8 @@
         "ergonomics": {
           "value": 6,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 10,
-          "unit": "%"
         }
-      },
-      "weapon_handling": "+10 %",
-      "size_change_vertical": "+1"
+      }
     }
   },
   {
@@ -39717,15 +39592,10 @@
         "ergonomics": {
           "value": 4,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 8,
-          "unit": "%"
         }
       },
-      "weapon_handling": "+8 %",
-      "size_change_vertical": "+1",
-      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/67/RK-9_Grip_inspect.png/revision/latest?cb=20260306025648"
+      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/6/67/RK-9_Grip_inspect.png/revision/latest?cb=20260306025648",
+      "image_source": "matched-wiki-record"
     }
   },
   {
@@ -40013,8 +39883,7 @@
           "value": 6,
           "unit": "%"
         }
-      },
-      "size_change_vertical": "+1"
+      }
     }
   },
   {
@@ -40046,8 +39915,6 @@
         }
       },
       "recoil_control": "???? %",
-      "weapon_handling": "???? %",
-      "size_change_vertical": "???",
       "image": "https://gzw-data.dev/assets/items/pistol_grips/IS_PistolGrip_Type51Grips.webp",
       "image_source": "matched-wiki-record"
     }
@@ -40117,14 +39984,8 @@
         "ergonomics": {
           "value": 2,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 2,
-          "unit": "%"
         }
-      },
-      "weapon_handling": "+2.0 %",
-      "size_change_vertical": "???"
+      }
     }
   },
   {
@@ -42503,13 +42364,8 @@
         "ergonomics": {
           "value": -8,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": -8,
-          "unit": "%"
         }
-      },
-      "weapon_handling": "-8 %"
+      }
     }
   },
   {
@@ -42695,13 +42551,8 @@
         "ergonomics": {
           "value": -12,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": -12,
-          "unit": "%"
         }
-      },
-      "weapon_handling": "-12 %"
+      }
     }
   },
   {
@@ -42749,13 +42600,8 @@
         "ergonomics": {
           "value": -12,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": -12,
-          "unit": "%"
         }
       },
-      "weapon_handling": "-12 %",
       "image": "https://gzw-data.dev/assets/items/sights/IS_Sight_EotechVudu3518x50Ffp.webp",
       "image_source": "matched-wiki-record"
     }
@@ -43042,7 +42888,6 @@
         }
       },
       "recoil_control": "+??? %",
-      "reload_speed": "+??? %",
       "image": "https://gzw-data.dev/assets/items/receivers/IS_Slide_Colt1911Slide.webp",
       "image_source": "matched-wiki-record"
     }
@@ -43331,7 +43176,6 @@
         }
       },
       "recoil_control": "+??? %",
-      "reload_speed": "+??? %",
       "image": "https://gzw-data.dev/assets/items/receivers/IS_Slide_Type33Slide.webp",
       "image_source": "matched-wiki-record"
     }
@@ -43352,7 +43196,6 @@
         }
       },
       "recoil_control": "+??? %",
-      "reload_speed": "+??? %",
       "image": "https://gzw-data.dev/assets/items/receivers/IS_Slide_Type51Slide.webp",
       "image_source": "matched-wiki-record"
     }
@@ -43879,14 +43722,8 @@
         "ergonomics": {
           "value": 1,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 6,
-          "unit": "%"
         }
       },
-      "weapon_handling": "+6 %",
-      "size_change_horizontal": "+1",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_AkMagpulMoe.webp",
       "image_source": "matched-wiki-record"
     }
@@ -43922,14 +43759,8 @@
         "ergonomics": {
           "value": 11,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 6,
-          "unit": "%"
         }
       },
-      "weapon_handling": "+6 %",
-      "size_change_horizontal": "+1",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_ZenitcoPt1.webp",
       "image_source": "matched-wiki-record"
     }
@@ -43965,14 +43796,8 @@
         "ergonomics": {
           "value": 4,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 6,
-          "unit": "%"
         }
       },
-      "weapon_handling": "+6 %",
-      "size_change_horizontal": "+1",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_ZenitcoPt3.webp",
       "image_source": "matched-wiki-record"
     }
@@ -44055,14 +43880,8 @@
         "ergonomics": {
           "value": 3,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 8,
-          "unit": "%"
         }
       },
-      "weapon_handling": "+8 %",
-      "size_change_horizontal": "+1",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_ZhukovStock.webp",
       "image_source": "matched-wiki-record"
     }
@@ -44077,9 +43896,7 @@
       "sold_by": "Loot only",
       "manufacturer": "Magpul",
       "recoil_control": "+8 %",
-      "weapon_handling": "+8 %",
       "ergonomics": "+3 %",
-      "size_change_horizontal": "+1",
       "numeric_values": {
         "weight": {
           "value": 0.425,
@@ -44089,12 +43906,12 @@
           "value": 8,
           "unit": "%"
         },
-        "weapon_handling": {
-          "value": 8,
-          "unit": "%"
-        },
         "ergonomics": {
           "value": 3,
+          "unit": "%"
+        },
+        "weapon_handling": {
+          "value": 8,
           "unit": "%"
         }
       },
@@ -44128,7 +43945,6 @@
           "unit": "%"
         }
       },
-      "size_change_horizontal": "+1",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_Ak47AkmWooden.webp",
       "image_source": "matched-wiki-record"
     }
@@ -44157,14 +43973,8 @@
         "ergonomics": {
           "value": 3,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 2,
-          "unit": "%"
         }
       },
-      "weapon_handling": "+2.0%",
-      "size_change_horizontal": "+1",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_Ak74MPolymer.webp",
       "image_source": "matched-wiki-record"
     }
@@ -44190,7 +44000,6 @@
         }
       },
       "ergonomics": "+1 %",
-      "size_change_horizontal": "+1",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_Ak74NWooden.webp",
       "image_source": "matched-wiki-record"
     }
@@ -44220,14 +44029,8 @@
         "ergonomics": {
           "value": 4,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 4,
-          "unit": "%"
         }
-      },
-      "weapon_handling": "+4 %",
-      "size_change_horizontal": "+1"
+      }
     }
   },
   {
@@ -44253,15 +44056,9 @@
         "recoil_control": {
           "value": 4,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 2,
-          "unit": "%"
         }
       },
       "recoil_control": "+4 %",
-      "weapon_handling": "+2 %",
-      "size_change_horizontal": "+1",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_Aks74UFoldable.webp",
       "image_source": "matched-wiki-record"
     }
@@ -44289,14 +44086,8 @@
         "ergonomics": {
           "value": 8,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 2,
-          "unit": "%"
         }
       },
-      "weapon_handling": "+2 %",
-      "size_change_horizontal": "+1",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_Aks74UM4Foldable.webp",
       "image_source": "matched-wiki-record"
     }
@@ -44332,13 +44123,8 @@
         "ergonomics": {
           "value": 2,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 6,
-          "unit": "%"
         }
       },
-      "weapon_handling": "+6 %",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_Ar15ArchangelLowProfile.webp",
       "image_source": "matched-wiki-record"
     }
@@ -44366,13 +44152,8 @@
         "ergonomics": {
           "value": 8,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 6,
-          "unit": "%"
         }
       },
-      "weapon_handling": "+6 %",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_MagpulCtr.webp",
       "image_source": "matched-wiki-record"
     }
@@ -44387,7 +44168,6 @@
       "sold_by": "???",
       "manufacturer": "Magpul",
       "recoil_control": "+6 %",
-      "weapon_handling": "+6 %",
       "numeric_values": {
         "weight": {
           "value": 0.249,
@@ -44484,13 +44264,8 @@
         "ergonomics": {
           "value": 4,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 2,
-          "unit": "%"
         }
       },
-      "weapon_handling": "+2 %",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_CaaM401NylonStock.webp",
       "image_source": "matched-wiki-record"
     }
@@ -44521,8 +44296,6 @@
           "unit": "%"
         }
       },
-      "weapon_handling": "???%",
-      "size_change_horizontal": "???",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_LmtSopmodStock.webp",
       "image_source": "matched-wiki-record"
     }
@@ -44580,13 +44353,8 @@
         "ergonomics": {
           "value": 1,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 6,
-          "unit": "%"
         }
       },
-      "weapon_handling": "+6 %",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_MagpulMoe.webp",
       "image_source": "matched-wiki-record"
     }
@@ -44897,8 +44665,6 @@
           "unit": "%"
         }
       },
-      "weapon_handling": "???%",
-      "size_change_horizontal": "???",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_Ar15ArchangelCheekRiser.webp",
       "image_source": "matched-wiki-record"
     }
@@ -44935,13 +44701,8 @@
         "ergonomics": {
           "value": 2,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 4,
-          "unit": "%"
         }
-      },
-      "weapon_handling": "+4 %"
+      }
     }
   },
   {
@@ -44954,8 +44715,6 @@
       "sold_by": "???",
       "manufacturer": "Daniel Defense",
       "recoil_control": "???%",
-      "weapon_handling": "???%",
-      "size_change_horizontal": "???",
       "numeric_values": {
         "weight": {
           "value": 0.227,
@@ -45844,8 +45603,6 @@
           "unit": "%"
         }
       },
-      "weapon_handling": "???%",
-      "size_change_horizontal": "???",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_MagpulSgaMossbergStock.webp",
       "image_source": "matched-wiki-record"
     }
@@ -45873,8 +45630,6 @@
         }
       },
       "recoil_control": "???%",
-      "weapon_handling": "???%",
-      "size_change_horizontal": "???",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_MossbergSyntheticStock.webp",
       "image_source": "matched-wiki-record"
     }
@@ -45933,13 +45688,8 @@
         "ergonomics": {
           "value": 2,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 6,
-          "unit": "%"
         }
       },
-      "weapon_handling": "+6 %",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_Rem700MagpulHunter.webp",
       "image_source": "matched-wiki-record"
     }
@@ -45954,8 +45704,6 @@
       "sold_by": "???",
       "manufacturer": "???",
       "recoil_control": "???%",
-      "weapon_handling": "???%",
-      "size_change_horizontal": "???",
       "numeric_values": {
         "weight": {
           "value": 1.45,
@@ -46072,7 +45820,6 @@
           "unit": "kg"
         }
       },
-      "size_change_horizontal": "+1",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_RemingtonM870ExpressWood.webp",
       "image_source": "matched-wiki-record"
     }
@@ -46101,14 +45848,8 @@
         "ergonomics": {
           "value": 5,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 6,
-          "unit": "%"
         }
       },
-      "weapon_handling": "+6 %",
-      "size_change_horizontal": "+1",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_RemingtonM870MagpulSga.webp",
       "image_source": "matched-wiki-record"
     }
@@ -46123,8 +45864,6 @@
       "sold_by": "???",
       "manufacturer": "???",
       "recoil_control": "???%",
-      "weapon_handling": "???%",
-      "size_change_horizontal": "???",
       "numeric_values": {
         "weight": {
           "value": 0.68,
@@ -46160,14 +45899,8 @@
         "ergonomics": {
           "value": 2,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 2,
-          "unit": "%"
         }
-      },
-      "weapon_handling": "+2 %",
-      "size_change_horizontal": "+1"
+      }
     }
   },
   {
@@ -46194,14 +45927,8 @@
         "ergonomics": {
           "value": 11,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 2,
-          "unit": "%"
         }
       },
-      "weapon_handling": "+2 %",
-      "size_change_horizontal": "+1",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_McxMpxFoldingVisor.webp",
       "image_source": "matched-wiki-record"
     }
@@ -46231,14 +45958,8 @@
         "ergonomics": {
           "value": 13,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 2,
-          "unit": "%"
         }
-      },
-      "weapon_handling": "+2 %",
-      "size_change_horizontal": "+1"
+      }
     }
   },
   {
@@ -46266,8 +45987,6 @@
           "unit": "%"
         }
       },
-      "weapon_handling": "???%",
-      "size_change_horizontal": "???",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_McxMpxFolding.webp",
       "image_source": "matched-wiki-record"
     }
@@ -46298,9 +46017,7 @@
           "value": 2,
           "unit": "%"
         }
-      },
-      "weapon_handling": "???%",
-      "size_change_horizontal": "???"
+      }
     }
   },
   {
@@ -46336,7 +46053,6 @@
           "unit": "%"
         }
       },
-      "size_change_horizontal": "+1",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_McxMpxTelescoping.webp",
       "image_source": "matched-wiki-record"
     }
@@ -46423,13 +46139,8 @@
         "ergonomics": {
           "value": 1,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 4,
-          "unit": "%"
         }
       },
-      "weapon_handling": "+4 %",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_MosinProMagArchangel.webp",
       "image_source": "matched-wiki-record"
     }
@@ -46459,13 +46170,8 @@
         "ergonomics": {
           "value": 4,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 4,
-          "unit": "%"
         }
-      },
-      "weapon_handling": "+4.0%"
+      }
     }
   },
   {
@@ -46521,7 +46227,6 @@
           "unit": "%"
         }
       },
-      "weapon_handling": "???%",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_MosinRifleWooden.webp",
       "image_source": "matched-wiki-record"
     }
@@ -46553,7 +46258,6 @@
           "unit": "%"
         }
       },
-      "weapon_handling": "???%",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_MosinSniperRifleWooden.webp",
       "image_source": "matched-wiki-record"
     }
@@ -46584,7 +46288,6 @@
           "unit": "%"
         }
       },
-      "size_change_horizontal": "+1",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_Mp5A2Stock.webp",
       "image_source": "matched-wiki-record"
     }
@@ -46620,14 +46323,8 @@
         "ergonomics": {
           "value": 4,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 2,
-          "unit": "%"
         }
       },
-      "weapon_handling": "+2 %",
-      "size_change_horizontal": "+1",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_Mp5A3Stock.webp",
       "image_source": "matched-wiki-record"
     }
@@ -46656,14 +46353,8 @@
         "ergonomics": {
           "value": 9,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 1,
-          "unit": "%"
         }
       },
-      "weapon_handling": "+1 %",
-      "size_change_horizontal": "+1",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_SpuhrMp5Hk3353Stock.webp",
       "image_source": "matched-wiki-record"
     }
@@ -46694,7 +46385,6 @@
           "unit": "%"
         }
       },
-      "size_change_horizontal": "+1",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_Mp7A1Retractable.webp",
       "image_source": "matched-wiki-record"
     }
@@ -46725,7 +46415,6 @@
           "unit": "%"
         }
       },
-      "size_change_horizontal": "+1",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_Mp7A2Retractable.webp",
       "image_source": "matched-wiki-record"
     }
@@ -46812,14 +46501,8 @@
         "ergonomics": {
           "value": 6,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 2,
-          "unit": "%"
         }
-      },
-      "weapon_handling": "+2 %",
-      "size_change_horizontal": "+1"
+      }
     }
   },
   {
@@ -46969,13 +46652,8 @@
         "ergonomics": {
           "value": 2,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 5,
-          "unit": "%"
         }
       },
-      "weapon_handling": "+5 %",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_SksMatadorArmsSabertoothMkII.webp",
       "image_source": "matched-wiki-record"
     }
@@ -47008,7 +46686,6 @@
         }
       },
       "ergonomics": "+1 %",
-      "size_change_horizontal": "+1",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_SksWood.webp",
       "image_source": "matched-wiki-record"
     }
@@ -47037,14 +46714,8 @@
         "ergonomics": {
           "value": 1,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 2,
-          "unit": "%"
         }
       },
-      "weapon_handling": "+2 %",
-      "size_change_horizontal": "+1",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_AtiSksStrikeforceTactLite.webp",
       "image_source": "matched-wiki-record"
     }
@@ -47228,14 +46899,8 @@
         "ergonomics": {
           "value": 3,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": 2,
-          "unit": "%"
         }
       },
-      "weapon_handling": "+2 %",
-      "size_change_horizontal": "+1",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_SvdPolymerStockwithGrip.webp",
       "image_source": "matched-wiki-record"
     }
@@ -47266,8 +46931,6 @@
           "unit": "%"
         }
       },
-      "weapon_handling": "???%",
-      "size_change_horizontal": "???",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_SvdWoodenStockwithGrip.webp",
       "image_source": "matched-wiki-record"
     }
@@ -47436,8 +47099,6 @@
           "unit": "%"
         }
       },
-      "weapon_handling": "???%",
-      "size_change_horizontal": "???",
       "image": "https://gzw-data.dev/assets/items/stocks/IS_Stock_Vz61Wire.webp",
       "image_source": "matched-wiki-record"
     }
@@ -47506,13 +47167,8 @@
         "muzzle_device_efficiency": {
           "value": 12,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": -6,
-          "unit": "%"
         }
-      },
-      "weapon_handling": "-6 %"
+      }
     }
   },
   {
@@ -47550,13 +47206,8 @@
         "muzzle_device_efficiency": {
           "value": 12,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": -2,
-          "unit": "%"
         }
       },
-      "weapon_handling": "-2 %",
       "image": "https://gzw-data.dev/assets/items/suppressors/IS_Suppressor_Ak12Suppressor.webp",
       "image_source": "matched-wiki-record"
     }
@@ -47596,13 +47247,8 @@
         "muzzle_device_efficiency": {
           "value": 12,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": -2,
-          "unit": "%"
         }
       },
-      "weapon_handling": "-2 %",
       "image": "https://gzw-data.dev/assets/items/suppressors/IS_Suppressor_Ak15Suppressor.webp",
       "image_source": "matched-wiki-record"
     }
@@ -47797,13 +47443,8 @@
         "muzzle_device_efficiency": {
           "value": 12,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": -5,
-          "unit": "%"
         }
       },
-      "weapon_handling": "-5.0 %",
       "image": "https://gzw-data.dev/assets/items/suppressors/IS_Suppressor_BanishSuppressor.webp",
       "image_source": "matched-wiki-record"
     }
@@ -47844,13 +47485,8 @@
         "muzzle_device_efficiency": {
           "value": 10,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": -5,
-          "unit": "%"
         }
-      },
-      "weapon_handling": "-5 %"
+      }
     }
   },
   {
@@ -47888,13 +47524,8 @@
         "muzzle_device_efficiency": {
           "value": 6,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": -3,
-          "unit": "%"
         }
       },
-      "weapon_handling": "-3.0 %",
       "image": "https://gzw-data.dev/assets/items/suppressors/IS_Suppressor_HkMp5Sd9mmSuppressor.webp",
       "image_source": "matched-wiki-record"
     }
@@ -48049,13 +47680,8 @@
         "muzzle_device_efficiency": {
           "value": 12,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": -4,
-          "unit": "%"
         }
       },
-      "weapon_handling": "-4 %",
       "image": "https://gzw-data.dev/assets/items/suppressors/IS_Suppressor_MosinBramitSuppressor.webp",
       "image_source": "matched-wiki-record"
     }
@@ -48252,13 +47878,8 @@
         "muzzle_device_efficiency": {
           "value": 12,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": -4,
-          "unit": "%"
         }
-      },
-      "weapon_handling": "-4 %"
+      }
     }
   },
   {
@@ -48297,13 +47918,8 @@
         "muzzle_device_efficiency": {
           "value": 12,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": -5,
-          "unit": "%"
         }
-      },
-      "weapon_handling": "-5 %"
+      }
     }
   },
   {
@@ -48342,13 +47958,8 @@
         "muzzle_device_efficiency": {
           "value": 12,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": -4,
-          "unit": "%"
         }
-      },
-      "weapon_handling": "-4 %"
+      }
     }
   },
   {
@@ -48360,7 +47971,6 @@
       "weight": "0.620 kg",
       "sold_by": "Loot only",
       "manufacturer": "KAC",
-      "weapon_handling": "-4 %",
       "accuracy_modifier": "+3 %",
       "loudness_reduction": "+17 %",
       "muzzle_device_efficiency": "+5 %",
@@ -48368,10 +47978,6 @@
         "weight": {
           "value": 0.62,
           "unit": "kg"
-        },
-        "weapon_handling": {
-          "value": -4,
-          "unit": "%"
         },
         "accuracy_modifier": {
           "value": 3,
@@ -48383,6 +47989,10 @@
         },
         "muzzle_device_efficiency": {
           "value": 5,
+          "unit": "%"
+        },
+        "weapon_handling": {
+          "value": -4,
           "unit": "%"
         }
       },
@@ -48491,13 +48101,8 @@
         "muzzle_device_efficiency": {
           "value": 20,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": -10,
-          "unit": "%"
         }
       },
-      "weapon_handling": "-10 %",
       "image": "https://gzw-data.dev/assets/items/suppressors/IS_Suppressor_Salvo12.webp",
       "image_source": "matched-wiki-record"
     }
@@ -48602,13 +48207,8 @@
         "muzzle_device_efficiency": {
           "value": 12,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": -4,
-          "unit": "%"
         }
       },
-      "weapon_handling": "-4.0 %",
       "image": "https://gzw-data.dev/assets/items/suppressors/IS_Suppressor_SigSRD556.webp",
       "image_source": "matched-wiki-record"
     }
@@ -48733,13 +48333,8 @@
         "muzzle_device_efficiency": {
           "value": 20,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": -7,
-          "unit": "%"
         }
       },
-      "weapon_handling": "-7 %",
       "image": "https://gzw-data.dev/assets/items/suppressors/IS_Suppressor_SigSlhQdSuppressor.webp",
       "image_source": "matched-wiki-record"
     }
@@ -48825,13 +48420,8 @@
         "muzzle_device_efficiency": {
           "value": 15,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": -4,
-          "unit": "%"
         }
-      },
-      "weapon_handling": "-4 %"
+      }
     }
   },
   {
@@ -48843,7 +48433,6 @@
       "weight": "0.453 kg",
       "sold_by": "Loot only",
       "manufacturer": "Surefire",
-      "weapon_handling": "-4 %",
       "loudness_reduction": "+20 %",
       "muzzle_device_efficiency": "+7 %",
       "size_change_horizontal": "+1",
@@ -48851,10 +48440,6 @@
         "weight": {
           "value": 0.453,
           "unit": "kg"
-        },
-        "weapon_handling": {
-          "value": -4,
-          "unit": "%"
         },
         "loudness_reduction": {
           "value": 20,
@@ -48867,6 +48452,10 @@
         "accuracy": {
           "value": 4,
           "unit": "moa"
+        },
+        "weapon_handling": {
+          "value": -4,
+          "unit": "%"
         }
       },
       "image": "https://gzw-data.dev/assets/items/suppressors/IS_Suppressor_SurefireSocomRc1SuppressorFDE.webp",
@@ -49107,7 +48696,6 @@
           "unit": "%"
         }
       },
-      "weapon_handling": "+???? %",
       "image": "https://gzw-data.dev/assets/items/suppressors/IS_Suppressor_Type51Suppressor.webp",
       "image_source": "matched-wiki-record"
     }
@@ -49226,13 +48814,8 @@
         "muzzle_device_efficiency": {
           "value": 12,
           "unit": "%"
-        },
-        "weapon_handling": {
-          "value": -4,
-          "unit": "%"
         }
       },
-      "weapon_handling": "-4.0 %",
       "image": "https://gzw-data.dev/assets/items/suppressors/IS_Suppressor_Vlc556Mark1Suppressor.webp",
       "image_source": "matched-wiki-record"
     }
@@ -49281,7 +48864,6 @@
           "unit": "%"
         }
       },
-      "weapon_handling": "+???? %",
       "image": "https://gzw-data.dev/assets/items/suppressors/IS_Suppressor_Vz61TosSuppressor.webp",
       "image_source": "matched-wiki-record"
     }
@@ -53501,6 +53083,19 @@
   {
     "dataset": "vendor_stock",
     "raw": {
+      "name": "Building Materials Crate (Artisan)",
+      "id": "artisan-containers-building-materials-crate",
+      "item": "Building Materials Crate",
+      "vendor": "Artisan",
+      "rank": 2,
+      "category": "containers",
+      "type": "Container",
+      "buy_price": "$17,887"
+    }
+  },
+  {
+    "dataset": "vendor_stock",
+    "raw": {
       "name": "C2 BAG Combat Compact Backpack (Handshake)",
       "id": "handshake-backpacks-c2-bag-combat-compact-backpack",
       "item": "C2 BAG Combat Compact Backpack",
@@ -54086,6 +53681,19 @@
   {
     "dataset": "vendor_stock",
     "raw": {
+      "name": "Crafting Materials Box (Lab Rat)",
+      "id": "lab-rat-containers-crafting-materials-box",
+      "item": "Crafting Materials Box",
+      "vendor": "Lab Rat",
+      "rank": 3,
+      "category": "containers",
+      "type": "Container",
+      "buy_price": "$22,549"
+    }
+  },
+  {
+    "dataset": "vendor_stock",
+    "raw": {
       "name": "CRC 1U004A Handguard (Turncoat)",
       "id": "turncoat-handguards-crc-1u004a-handguard",
       "item": "CRC 1U004A Handguard",
@@ -54367,6 +53975,19 @@
       "category": "glasses",
       "type": "Glasses",
       "buy_price": "$125"
+    }
+  },
+  {
+    "dataset": "vendor_stock",
+    "raw": {
+      "name": "Disassembly Materials Container (Artisan)",
+      "id": "artisan-containers-disassembly-materials-container",
+      "item": "Disassembly Materials Container",
+      "vendor": "Artisan",
+      "rank": 3,
+      "category": "containers",
+      "type": "Container",
+      "buy_price": "$22,549"
     }
   },
   {
@@ -59117,6 +58738,19 @@
       "rank": 1,
       "category": "tools",
       "buy_price": "$50"
+    }
+  },
+  {
+    "dataset": "vendor_stock",
+    "raw": {
+      "name": "Production Materials Case (Lab Rat)",
+      "id": "lab-rat-containers-production-materials-case",
+      "item": "Production Materials Case",
+      "vendor": "Lab Rat",
+      "rank": 3,
+      "category": "containers",
+      "type": "Container",
+      "buy_price": "$22,549"
     }
   },
   {

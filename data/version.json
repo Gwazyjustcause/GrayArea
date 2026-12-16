@@ -1,6 +1,6 @@
 {
   "dataVersion": "2026-12-15T00:02:45.051051Z",
-  "syncedAt": "2026-12-15T03:51:37.319Z",
+  "syncedAt": "2026-12-16T03:00:28.929Z",
   "records": 3247,
   "pricedRecords": 680,
   "missingPrices": 2567,
@@ -8,7 +8,7 @@
   "communityPrices": 0,
   "manualPrices": 0,
   "categories": 85,
-  "previousRecords": 3242,
+  "previousRecords": 3247,
   "images": 1583,
   "imageCoverage": 48.8,
   "imagesReused": 488,

@@ -11538,6 +11538,63 @@
     }
   },
   {
+    "dataset": "event_content",
+    "raw": {
+      "name": "Classic Christmas Gift",
+      "id": "classic-christmas-gift",
+      "type": "Miscellaneous",
+      "weight": "0.5kg",
+      "grid_size": "1x1",
+      "manufacturer": "General Local",
+      "sell_price": "$0",
+      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/03/Classic_Christmas_Gift_inspect.png/revision/latest/scale-to-width-down/268?cb=20261217193357",
+      "numeric_values": {
+        "weight": {
+          "value": 0.5,
+          "unit": "kg"
+        }
+      }
+    }
+  },
+  {
+    "dataset": "event_content",
+    "raw": {
+      "name": "Exclusive Christmas Gift",
+      "id": "exclusive-christmas-gift",
+      "type": "Miscellaneous",
+      "weight": "2kg",
+      "grid_size": "2x2",
+      "manufacturer": "General Local",
+      "sell_price": "$0",
+      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/dc/Exclusive_Christmas_Gift_inspect.png/revision/latest/scale-to-width-down/268?cb=20261217191923",
+      "numeric_values": {
+        "weight": {
+          "value": 2,
+          "unit": "kg"
+        }
+      }
+    }
+  },
+  {
+    "dataset": "event_content",
+    "raw": {
+      "name": "Special Christmas Gift",
+      "id": "special-christmas-gift",
+      "type": "Miscellaneous",
+      "weight": "1kg",
+      "grid_size": "2x1",
+      "manufacturer": "General Local",
+      "sell_price": "$0",
+      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/b/be/Special_Christmas_Gift_inspect.png/revision/latest/scale-to-width-down/268?cb=20261217192931",
+      "numeric_values": {
+        "weight": {
+          "value": 1,
+          "unit": "kg"
+        }
+      }
+    }
+  },
+  {
     "dataset": "evidence",
     "raw": {
       "name": "Army Intel",
@@ -28164,13 +28221,13 @@
       "manufacturer": "General Local",
       "sell_price": "$22,500",
       "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5c/Sarin_Canister_inspect.png/revision/latest?cb=20261120132945",
-      "sell_price_source": "gzwitems.com",
       "numeric_values": {
         "weight": {
           "value": 2,
           "unit": "kg"
         }
       },
+      "sell_price_source": "gzwitems.com",
       "price_status": "verified",
       "price_source": "GZW wiki / game data"
     }

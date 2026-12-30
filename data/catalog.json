@@ -15229,7 +15229,7 @@
     "raw": {
       "name": "Looting",
       "id": "looting",
-      "content": "Looting is the main source for acquiring Loot, gear and weapons scattered throughout the map. The locker is a safe location for players to store their items. Depending on the edition of the game purchased, the locker will be a different size: 10x25 on Standard Edition 10x35 on Tactical Edition 10x45 on Elite Edition 10x60 on Supporter Edition The locker size can be upgraded via the DLC packs, found on the Steam Store , or by leveling your PMC up in game. 10x35 is unlocked at PMC Level 20 10x45 is unlocked at PMC Level 30 10x60 is unlocked at PMC Level 40 The equipment screen is where players can equip weapons and gear on their character. Before deploying to the battle field, you can place whatever you want to bring into battle. Once in battle, everything you brought in with you with the exception of the Secure Lockbox and their contents, as well as Melee weapons, can be lost. In your inventory, you can equip a primary weapon , Headwear , Glasses , Headsets , Armor Vests and Tactical Rigs . Additionally, you can equip gear in your Carriers section that will hold items such as a Plate Carrier , Backpacks and Belts . Items inside carriers marked with a lightning bolt symbol (such as medicine , throwables or Provisions ), are available for quick access. Secure Lockboxes are containers that you can bring into battle which, along with their contents, will not be lost upon death. Every player starts with a lockbox depending on the edition of the game purchased. 2x2 Storage for the Safelock Protected Ruck Case 3x2 Storage for the Snuck 908 Portable Lockbox 3x3 Storage for the TAS Secure Case The Vendors are who you go to purchase equipment from. Money will be taken and deposited into your Locker. Depending on your reputation with the vendor, items may become available for purchase. Vendors also offer Tasks that require you to complete certain objectives for rewards that may include Gear, Money, Experience and Reputation. These containers have a limited assortment of loot that spawns inside of them. They reset once every 30 minutes if no players interacted with it. They have set locations across the entire island Image Name Description Buried Cache A 2x6 or 3x6 grid buried cache. Cheap Jacket A 1x2 grid jacket hanging, usually contains food items or USD Cash Register Cash registers are 2x2 slot loot containers that only contain stacks of Dollars . Civilian Chest Civilian chests are 3x3 slot loot containers that can have a bunch of civilian clothing and items. Plastic Container A plastic container holding various clothing and provisions inside. Briefcase (Container) Briefcases are 3x3 slot loot containers that can have a bunch of civilian clothing and items. Cooler Coolers are 3x3 slot loot containers that can have a bunch of food and drink. Tool Box Tool Boxes are 3x3 slot loot containers that can have a bunch of hardware and tools. Dead Body Dead body are 2x2 slot loot containers that can have a bunch of various items. Donation Box Donation Box is a 8x10 container available at each Factions main base used to share equipment with other members of the faction. Duffle Bag Duffle Bag are 5x3 slot loot containers that can have a bunch of various items from weapon, weapon parts, to food and drink. Equipment Box Equipment boxes are 7x4 slot loot containers that can have a bunch of gear. Supply Crate Supply crates are 6x4 slot loot containers that are used for custom events. Firearms Box Firearms boxes are 8x3 slot loot containers that can have a bunch of weapons and weapon parts. First Aid Cabinet First Aid Cabinets are 3x4 slot loot containers that can have a bunch of medical items. Food Storage Food storages are 3x3 slot loot containers that can have a bunch of food and drink. Jewelry Box Jewelry boxes are 3x3 and 2x2 slot loot containers that can have a bunch of jewelries and valuable items. Medical Bag Medical Bag are 4x4 slot loot containers that can have a bunch of medical items. File:Medical box.png Medical box Medical box are 4x4 slot loot containers that can have a bunch of medical items. Medical Cooler Medical Cooler are 4x4 slot loot containers that can have a bunch of chilled medical items. Metal Box Metal Box are 2x2 slot loot containers that can have a bunch of valuable items. Military Firearms Crate Military Firearms Crate are 8x3 slot loot containers that can have a bunch of food and drink. File:Military Food Transport Crate.png Military Food Transport Crate Military Food Transport Crate are 3x3 slot loot containers that can have a bunch of food and drink. File:Military Gear Crate.png Military Gear Crate Military Gear Crate are 8x3 slot loot containers that can have a bunch of military gear. File:Military Medical Crate.png Military Medical Crate Military Medical Crate are 3x3 slot loot containers that can have a bunch of medical items. File:PMC Firearms Box.png PMC Firearms Box PMC Firearms Box are 8x6 slot loot containers that can have a bunch of weapons and weapons parts for PMCs. File:CSI Firearms Box.png CSI Firearms Box CSI Firearms Box are 8x6 slot loot containers that can have a bunch of weapons and weapons parts for PMCs. File:LRI Firearms Box.png LRI Firearms Box LRI Firearms Box are 8x6 slot loot containers that can have a bunch of weapons and weapons parts for PMCs. File:MSS Firearms Box.png MSS Firearms Box MSS Firearms Box are 8x6 slot loot containers that can have a bunch of weapons and weapons parts for PMCs. PMC Gear Box PMC Gear Box are 8x6 slot loot containers that can have a bunch of gear and armors for PMCs. File:CSI Gear Box.png CSI Gear Box CSI Gear Box are 8x6 slot loot containers that can have a bunch of gear and armors for PMCs. . File:LRI Gear Box.png LRI Gear Box LRI Gear Box are 8x6 slot loot containers that can have a bunch of gear and armors for PMCs. MSS Gear Box MSS Gear Box are 8x6 slot loot containers that can have a bunch of gear and armors for PMCs. File:Purse.png Purse Purse are 3x3 slot loot containers that can have a bunch of valaubles items. Safe Safe are 4x4 slot loot containers that can have a bunch of valuables items. File:UN Cooler.png UN Cooler UN Cooler are 4x4 slot loot containers that can have a bunch of food items. File:UN Equipment Box.png UN Equipment Box UN Equipment Box are 4x4 slot loot containers that can have a bunch of gear. UN Firearms Box UN Firearms Box are 7x4 slot loot containers that can have a bunch of weapons and weapon parts. File:UN Firearms Crate.png UN Firearms Crate UN Firearms Crate are 7x4 slot loot containers that can have a bunch of weapons and weapon parts. File:UN Food Transport Crate.png UN Food Transport Crate UN Food Transport Crate are 4x4 slot loot containers that can have a bunch of food and drink items. File:UN Gear Crate.png UN Gear Crate UN Gear Crate are 8x6 slot loot containers that can have a bunch of gear and armors. Wooden Equipment Box Wooden Equipment Box are 6x5 slot loot containers that can have a bunch of gear and armors. Wooden Firearms Box Wooden Firearms Box are 8x3 slot loot containers that can have a bunch of weapons and weapon parts. Ammo Box (Container)",
+      "content": "Looting is the main source for acquiring Loot, gear and weapons scattered throughout the map. The locker is a safe location for players to store their items. Depending on the edition of the game purchased, the locker will be a different size: 10x25 on Standard Edition 10x35 on Tactical Edition 10x45 on Elite Edition 10x60 on Supporter Edition The locker size can be upgraded via the DLC packs, found on the Steam Store , or by leveling your PMC up in game. 10x35 is unlocked at PMC Level 20 10x45 is unlocked at PMC Level 30 10x60 is unlocked at PMC Level 40 The equipment screen is where players can equip weapons and gear on their character. Before deploying to the battle field, you can place whatever you want to bring into battle. Once in battle, everything you brought in with you with the exception of the Secure Lockbox and their contents, as well as Melee weapons, can be lost. In your inventory, you can equip a primary weapon , Headwear , Glasses , Headsets , Armor Vests and Tactical Rigs . Additionally, you can equip gear in your Carriers section that will hold items such as a Plate Carrier , Backpacks and Belts . Items inside carriers marked with a lightning bolt symbol (such as medicine , throwables or Provisions ), are available for quick access. Secure Lockboxes are containers that you can bring into battle which, along with their contents, will not be lost upon death. Every player starts with a lockbox depending on the edition of the game purchased. 2x2 Storage for the Safelock Protected Ruck Case 3x2 Storage for the Snuck 908 Portable Lockbox 3x3 Storage for the TAS Secure Case The Vendors are who you go to purchase equipment from. Money will be taken and deposited into your Locker. Depending on your reputation with the vendor, items may become available for purchase. Vendors also offer Tasks that require you to complete certain objectives for rewards that may include Gear, Money, Experience and Reputation. These containers have a limited assortment of loot that spawns inside of them. They reset once every 30 minutes if no players interacted with it. They have set locations across the entire island Image Name Description Buried Cache A 2x6 or 3x6 grid buried cache. Cheap Jacket A 1x2 grid jacket hanging, usually contains food items or USD Cash Register Cash registers are 2x2 slot loot containers that only contain stacks of Dollars . Civilian Chest Civilian chests are 3x3 slot loot containers that can have a bunch of civilian clothing and items. Plastic Container A plastic container holding various clothing and provisions inside. Briefcase (Container) Briefcases are 3x3 slot loot containers that can have a bunch of civilian clothing and items. Cooler Coolers are 3x3 slot loot containers that can have a bunch of food and drink. Tool Box Tool Boxes are 3x3 slot loot containers that can have a bunch of hardware and tools. Dead Body Dead body are 2x2 slot loot containers that can have a bunch of various items. Donation Box Donation Box is a 8x10 container available at each Factions main base used to share equipment with other members of the faction. Duffle Bag Duffle Bag are 5x3 slot loot containers that can have a bunch of various items from weapon, weapon parts, to food and drink. Equipment Box Equipment boxes are 7x4 slot loot containers that can have a bunch of gear. Supply Crate Supply crates are 6x4 slot loot containers that are used for custom events. Building Materials Crate 10x8 crate containing various building materials. Firearms Box Firearms boxes are 8x3 slot loot containers that can have a bunch of weapons and weapon parts. First Aid Cabinet First Aid Cabinets are 3x4 slot loot containers that can have a bunch of medical items. Food Storage Food storages are 3x3 slot loot containers that can have a bunch of food and drink. Jewelry Box Jewelry boxes are 3x3 and 2x2 slot loot containers that can have a bunch of jewelries and valuable items. Medical Bag Medical Bag are 4x4 slot loot containers that can have a bunch of medical items. File:Medical box.png Medical box Medical box are 4x4 slot loot containers that can have a bunch of medical items. Medical Cooler Medical Cooler are 4x4 slot loot containers that can have a bunch of chilled medical items. Metal Box Metal Box are 2x2 slot loot containers that can have a bunch of valuable items. Military Firearms Crate Military Firearms Crate are 8x3 slot loot containers that can have a bunch of food and drink. File:Military Food Transport Crate.png Military Food Transport Crate Military Food Transport Crate are 3x3 slot loot containers that can have a bunch of food and drink. File:Military Gear Crate.png Military Gear Crate Military Gear Crate are 8x3 slot loot containers that can have a bunch of military gear. File:Military Medical Crate.png Military Medical Crate Military Medical Crate are 3x3 slot loot containers that can have a bunch of medical items. File:PMC Firearms Box.png PMC Firearms Box PMC Firearms Box are 8x6 slot loot containers that can have a bunch of weapons and weapons parts for PMCs. File:CSI Firearms Box.png CSI Firearms Box CSI Firearms Box are 8x6 slot loot containers that can have a bunch of weapons and weapons parts for PMCs. File:LRI Firearms Box.png LRI Firearms Box LRI Firearms Box are 8x6 slot loot containers that can have a bunch of weapons and weapons parts for PMCs. File:MSS Firearms Box.png MSS Firearms Box MSS Firearms Box are 8x6 slot loot containers that can have a bunch of weapons and weapons parts for PMCs. PMC Gear Box PMC Gear Box are 8x6 slot loot containers that can have a bunch of gear and armors for PMCs. File:CSI Gear Box.png CSI Gear Box CSI Gear Box are 8x6 slot loot containers that can have a bunch of gear and armors for PMCs. . File:LRI Gear Box.png LRI Gear Box LRI Gear Box are 8x6 slot loot containers that can have a bunch of gear and armors for PMCs. MSS Gear Box MSS Gear Box are 8x6 slot loot containers that can have a bunch of gear and armors for PMCs. File:Purse.png Purse Purse are 3x3 slot loot containers that can have a bunch of valaubles items. Safe Safe are 4x4 slot loot containers that can have a bunch of valuables items. File:UN Cooler.png UN Cooler UN Cooler are 4x4 slot loot containers that can have a bunch of food items. File:UN Equipment Box.png UN Equipment Box UN Equipment Box are 4x4 slot loot containers that can have a bunch of gear. UN Firearms Box UN Firearms Box are 7x4 slot loot containers that can have a bunch of weapons and weapon parts. File:UN Firearms Crate.png UN Firearms Crate UN Firearms Crate are 7x4 slot loot containers that can have a bunch of weapons and weapon parts. File:UN Food Transport Crate.png UN Food Transport Crate UN Food Transport Crate are 4x4 slot loot containers that can have a bunch of food and drink items. File:UN Gear Crate.png UN Gear Crate UN Gear Crate are 8x6 slot loot containers that can have a bunch of gear and armors. Wooden Equipment Box Wooden Equipment Box are 6x5 slot loot containers that can have a bunch of gear and armors. Wooden Firearms Box Wooden Firearms Box are 8x3 slot loot containers that can have a bunch of weapons and weapon parts. Ammo Box (Container)",
       "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/f/f2/CharacterEquipmentScreen.png/revision/latest/scale-to-width-down/200?cb=20240430221347"
     }
   },
@@ -15569,7 +15569,7 @@
       "type": "Gas Block",
       "weight": "0.13 kg",
       "sold_by": "Gunny R.2",
-      "buy_price": "$210.8",
+      "buy_price": "$210",
       "manufacturer": "COLT",
       "muzzle_device_efficiency": "+7 %",
       "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/d/da/M4A1_Standard_Gas_Block_inspect.png/revision/latest/scale-to-width-down/268?cb=20240507135422",
@@ -15680,6 +15680,14 @@
       },
       "image": "https://gzw-data.dev/assets/items/other_weapon_parts/IS_GasBlock_SigMcxGN.webp",
       "image_source": "matched-wiki-record"
+    }
+  },
+  {
+    "dataset": "gas_blocks",
+    "raw": {
+      "name": "SIG MCX Gas Block 5.56x45",
+      "id": "sig-mcx-gas-block-5.56x45",
+      "type": "Gas Block"
     }
   },
   {
@@ -19227,6 +19235,15 @@
   {
     "dataset": "handguards",
     "raw": {
+      "name": "SIG MCX 10\" Handguard (Green)",
+      "id": "sig-mcx-10-handguard-green",
+      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/7/75/SIG_MCX_10%22_Handguard_inspect.png/revision/latest?cb=20260306023302",
+      "image_source": "fandom-page"
+    }
+  },
+  {
+    "dataset": "handguards",
+    "raw": {
       "name": "SIG MCX 12\" SD Handguard",
       "id": "sig-mcx-12\"-sd-handguard",
       "type": "Handguard",
@@ -19292,6 +19309,13 @@
   {
     "dataset": "handguards",
     "raw": {
+      "name": "SIG MCX 12\" SD Handguard (Green)",
+      "id": "sig-mcx-12-sd-handguard-green"
+    }
+  },
+  {
+    "dataset": "handguards",
+    "raw": {
       "name": "SIG MCX 16\" Handguard",
       "id": "sig-mcx-16\"-handguard",
       "type": "Handguard",
@@ -19331,6 +19355,15 @@
   {
     "dataset": "handguards",
     "raw": {
+      "name": "SIG MCX 16\" Handguard (Green)",
+      "id": "sig-mcx-16-handguard-green",
+      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/8/83/SIG_MCX_16%22_Handguard_inspect.png/revision/latest?cb=20260306023608",
+      "image_source": "fandom-page"
+    }
+  },
+  {
+    "dataset": "handguards",
+    "raw": {
       "name": "SIG MCX 8\" Handguard",
       "id": "sig-mcx-8\"-handguard",
       "type": "Handguard",
@@ -19363,6 +19396,13 @@
     "raw": {
       "name": "SIG MCX 8\" Handguard (FDE)",
       "id": "sig-mcx-8\"-handguard-fde"
+    }
+  },
+  {
+    "dataset": "handguards",
+    "raw": {
+      "name": "SIG MCX 8\" Handguard (Green)",
+      "id": "sig-mcx-8-handguard-green"
     }
   },
   {
@@ -21927,8 +21967,8 @@
     "raw": {
       "name": "Hideout",
       "id": "hideout",
-      "content": "The Hideout in Gray Zone Warfare is the players's personal workspace. It consists of several rooms, each dedicated to creating different types of items. To make full use of the Hideout, the player needs to build and upgrade stations within its rooms. These stations expand the capabilities of individual rooms and allow the player to perform more complex pipelines. The player also needs to acquire production recipes and crafting recipes by completing specific hideout tasks, which provide the knowledge needed to create specific items in the Hideout. Heat Source Extraction Vessel Reaction Vessel Filtration Analysis Glassware Storage Equipment Safety Level Requirements Function 1 3 Steel 2 Construction Material 1 Wood + x Heat control 2 4 Steel 2 Plumbing Parts 3 Construction Material 1 Burner Head 10 Steel 5 Plumbing Parts 5 Construction Material 2 Burner Head 2 Mechanical Parts $40,000 Dollars + 2 Heat control 1 Steel 1 Copper 1 Plumbing Parts 1 Analog Indicator + x Extraction & Reaction 5 Copper 1 Water Pump 2 Plastics 1 Construction Material 1 Silicone Sealant 2 Chemicals 1 Zinc Electrode 3 12 Steel 3 Stainless Steel Sheet 6 Mechanical Parts $45,000 Dollars 2 Wood 4 Fabrics + 1 Filtration & Processing 3 Fine Metal Mesh 1 Electrical Parts 1 Circuit Board 1 Complex Glass Electrode + x Analysis & Precision 4 Electrical Parts 3 Circuit Board 1 Vapor Lamp 1 Crystal Prism $35,000 Dollars 1 Glass 1 Plastics 1 Laboratory Flask 2 Glass 1 Mechanical Pipette 1 Refrigerant + 2 Storage Capacity 3 Glass 6 Steel 5 Glass 2 Refrigerant 2 Electrical Parts 2 Circuit Board 2 PC Fan + x Safety 5 Electrical Parts 3 PC Fan 1 HEPA Filter Hardware Software Micro Electronics Machine Tools RF Sensors 1 Motherboard 1 Graphics Card 1 CPU 1 PC Fan 1 RAM 1 Power Supply + x Compute Capacity 3 RAM 1 Server CPU 4 RAM + 2 Compute Capacity 3 Civilian Software 1 Military Software 6 Civilian Software 2 Military Software 1 Soldering Iron 1 Multimeter 1 Toolset + 1 Electronics Capability 2 Soldering Iron 1 Oscilloscope + 2 Electronics Capability 1 Microscope + 3 Electronics Capability + 1 Mechanical Engineering 1 Tooling Coolant 1 CNC Drill Bits + 2 Mechanical Engineering 1 Signal Generator + 1 Sensor and RF Processing 1 Laser Tube $30,000 Dollars + 2 Sensor and RF Processing 1 Mechanical Parts 9 Steel 3 Mechanical Parts 4 Stainless Steel Sheet Generator 1 Motor Oil 1 Dynamo + 9 Available Power 2 Steel Production time does continue once the player is off the game. If the storage is full, the production will continue counting off, and will be added to the storage once there is available slots. The disassembling of items continue once the player is off the game. If the storage is full, the disassembling will continue counting off, and will be added to the storage once there is available slots. Productions allows you to produce many items. It is done through either the Laboratory . Below is a complete list of these production recipes. Needed item Time Produced item x1 Opium Gum + x1 Garden Lime + x1 Ammonium Chloride + x1 Purified Water → 1 hour After completing Lab Rat 's task Proof of Concept x1 Low-Quality Morphine Base x1 Low-Quality Morphine Base + x1 Citric Acid + x1 Purified Water 1 hour 30 minutes After completing Lab Rat 's task Means of Production x1 10% Morphine Solution 1 hour 30 minutes After completing Lab Rat 's task Refining the Process x1 Medium-Quality Morphine Base x1 Medium-Quality Morphine Base + x1 Sulfuric Acid + x1 Methylparaben + x1 Saline 2 hours After completing Lab Rat 's task Expanding Operations x1 Stabilized Morphine Sulfate Liquid 2 hours After completing Lab Rat 's task Higher Standards x1 High-Quality Morphine Base x1 High-Quality Morphine Base + x1 Sulfuric Acid + x1 Sodium Citrate + x1 Edetate Disodium 2 hours 30 minutes After completing Lab Rat 's task The Price of Progress File:USP Morphine Sulfate icon.png x1 USP Morphine Sulfate x1 Medium-Quality Morphine Base + x1 Acetic Anhydride + x1 Sodium Carbonate + x1 Chloroform 2 hours After completing Vulture 's task Diversification x1 Gray Heroin x1 High-Quality Morphine Base + x1 Acetic Anhydride + x1 Ether + x1 Hydrochloric Acid + x1 Ethyl Alcohol 2 hours 30 minutes After completing Vulture 's task Premium Product File:Pure White Heroin icon.png x1 Pure White Heroin Disassembly is a specialized pipeline that allows the player to dismantle complex devices into their components.To disassemble an item, the player must move it from their Locker into the disassembly grid. Items in the grid are disassembled sequentially, with priority given to those closest to the top-left corner. The time required to disassemble each item is displayed on the disassembly button.\\n\\nMoving an item within the grid or returning it to the Locker resets its disassembly time.Items obtained through disassembly are stored in the Electronics Workshop storage space.Disassembly continues even while the player is offline. Recipes Disassembled item Duration Outcome Artillery Ballistic Calculator 4 hours LAF Artillery Data Logs + CPU Card Baget-53-31 Onboard Computer 6 hours Flight Data Drive + Avionics Processor Board Chemical Munitions Container 8 hours Sarin Canister Counter IED/Jammer Unit Electronic Warfare Configuration Drive + Digital Synthesis Engine Drone Interceptor AI Targeting Module IMSI Catcher Incriminating Phone Logs + Spoofing ASIC Module Last Line Defense Container Nerve Gas Canister Manpack Tactical Radio Encryption Key Drive + FPGA Module Chemical Containment Container Biohazard Canister Portable SATCOM Terminal Uplink Credentials Drive + Oven-Controlled Crystal Oscillator Radar Signal Processor Deep-Space Observation Data Drive + High-Speed Digital Processor Board Missile Seeker Head Missile Guidance Circuit ST1122 Storage Computer Incriminating Data Drive + Server RAM Module Radioisotope Fuel Cell Plutonium Canister UNLRA Field Terminal UNLRA Relief Manifest + Multi-Bus Converter",
-      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/b/b2/Gray_Heroin_icon.png/revision/latest?cb=20261110145239"
+      "content": "The Hideout in Gray Zone Warfare is the players's personal workspace. It consists of several rooms, each dedicated to creating different types of items. To make full use of the Hideout, the player needs to build and upgrade stations within its rooms. These stations expand the capabilities of individual rooms and allow the player to perform more complex pipelines. The player also needs to acquire production recipes and crafting recipes by completing specific hideout tasks, which provide the knowledge needed to create specific items in the Hideout. Heat Source Extraction Vessel Reaction Vessel Filtration Analysis Glassware Storage Equipment Safety Level Requirements Function 1 3 Steel 2 Construction Material 1 Wood + x Heat control 2 4 Steel 2 Plumbing Parts 3 Construction Material 1 Burner Head 10 Steel 5 Plumbing Parts 5 Construction Material 2 Burner Head 2 Mechanical Parts $40,000 Dollars + 2 Heat control 1 Steel 1 Copper 1 Plumbing Parts 1 Analog Indicator + x Extraction & Reaction 5 Copper 1 Water Pump 2 Plastics 1 Construction Material 1 Silicone Sealant 2 Chemicals 1 Zinc Electrode 3 12 Steel 3 Stainless Steel Sheet 6 Mechanical Parts $45,000 Dollars 2 Wood 4 Fabrics + 1 Filtration & Processing 3 Fine Metal Mesh 1 Electrical Parts 1 Circuit Board 1 Complex Glass Electrode + x Analysis & Precision 4 Electrical Parts 3 Circuit Board 1 Vapor Lamp 1 Crystal Prism $35,000 Dollars 1 Glass 1 Plastics 1 Laboratory Flask 2 Glass 1 Mechanical Pipette 1 Refrigerant + 2 Storage Capacity 3 Glass 6 Steel 5 Glass 2 Refrigerant 2 Electrical Parts 2 Circuit Board 2 PC Fan + x Safety 5 Electrical Parts 3 PC Fan 1 HEPA Filter Hardware Software Micro Electronics Machine Tools RF Sensors 1 Motherboard 1 Graphics Card 1 CPU 1 PC Fan 1 RAM 1 Power Supply + x Compute Capacity 3 RAM 1 Server CPU 4 RAM + 2 Compute Capacity 3 Civilian Software 1 Military Software 6 Civilian Software 2 Military Software 1 Soldering Iron 1 Multimeter 1 Toolset + 1 Electronics Capability 2 Soldering Iron 1 Oscilloscope + 2 Electronics Capability 1 Microscope + 3 Electronics Capability + 1 Mechanical Engineering 1 Tooling Coolant 1 CNC Drill Bits + 2 Mechanical Engineering 1 Signal Generator + 1 Sensor and RF Processing 1 Laser Tube $30,000 Dollars + 2 Sensor and RF Processing 1 Mechanical Parts 9 Steel 3 Mechanical Parts 4 Stainless Steel Sheet Generator 1 Motor Oil 1 Dynamo + 9 Available Power 2 Steel Production time does continue once the player is off the game. If the storage is full, the production will continue counting off, and will be added to the storage once there is available slots. The disassembling of items continue once the player is off the game. If the storage is full, the disassembling will continue counting off, and will be added to the storage once there is available slots. Productions allows you to produce many items. It is done through either the Laboratory . Below is a complete list of these production recipes. Needed item Time Produced item x1 Opium Gum + x1 Garden Lime + x1 Ammonium Chloride + x1 Purified Water → 1 hour After completing Lab Rat 's task Proof of Concept x1 Low-Quality Morphine Base x1 Low-Quality Morphine Base + x1 Citric Acid + x1 Purified Water 1 hour 30 minutes After completing Lab Rat 's task Means of Production x1 10% Morphine Solution 1 hour 30 minutes After completing Lab Rat 's task Refining the Process x1 Medium-Quality Morphine Base x1 Medium-Quality Morphine Base + x1 Sulfuric Acid + x1 Methylparaben + x1 Saline 2 hours After completing Lab Rat 's task Expanding Operations x1 Stabilized Morphine Sulfate Liquid 2 hours After completing Lab Rat 's task Higher Standards x1 High-Quality Morphine Base x1 High-Quality Morphine Base + x1 Sulfuric Acid + x1 Sodium Citrate + x1 Edetate Disodium 2 hours 30 minutes After completing Lab Rat 's task The Price of Progress x1 USP Morphine Sulfate x1 Medium-Quality Morphine Base + x1 Acetic Anhydride + x1 Sodium Carbonate + x1 Chloroform 2 hours After completing Vulture 's task Diversification x1 Gray Heroin x1 High-Quality Morphine Base + x1 Acetic Anhydride + x1 Ether + x1 Hydrochloric Acid + x1 Ethyl Alcohol 2 hours 30 minutes After completing Vulture 's task Premium Product File:Pure White Heroin icon.png x1 Pure White Heroin Disassembly is a specialized pipeline that allows the player to dismantle complex devices into their components.To disassemble an item, the player must move it from their Locker into the disassembly grid. Items in the grid are disassembled sequentially, with priority given to those closest to the top-left corner. The time required to disassemble each item is displayed on the disassembly button.\\n\\nMoving an item within the grid or returning it to the Locker resets its disassembly time.Items obtained through disassembly are stored in the Electronics Workshop storage space.Disassembly continues even while the player is offline. Recipes Disassembled item Duration Outcome Artillery Ballistic Calculator 4 hours LAF Artillery Data Logs + CPU Card Baget-53-31 Onboard Computer 6 hours Flight Data Drive + Avionics Processor Board Chemical Munitions Container 8 hours Sarin Canister Counter IED/Jammer Unit Electronic Warfare Configuration Drive + Digital Synthesis Engine Drone Interceptor AI Targeting Module IMSI Catcher Incriminating Phone Logs + Spoofing ASIC Module Last Line Defense Container Nerve Gas Canister Manpack Tactical Radio Encryption Key Drive + FPGA Module Chemical Containment Container Biohazard Canister Portable SATCOM Terminal Uplink Credentials Drive + Oven-Controlled Crystal Oscillator Radar Signal Processor Deep-Space Observation Data Drive + High-Speed Digital Processor Board Missile Seeker Head Missile Guidance Circuit ST1122 Storage Computer Incriminating Data Drive + Server RAM Module Radioisotope Fuel Cell Plutonium Canister UNLRA Field Terminal UNLRA Relief Manifest + Multi-Bus Converter",
+      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/5/5a/USP_Morphine_Sulfate_icon.png/revision/latest?cb=20261225171843"
     }
   },
   {
@@ -28009,13 +28049,13 @@
       "manufacturer": "General Local",
       "sell_price": "$8,000",
       "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/0/0b/10%25_Morphine_Solution_inspect.png/revision/latest/scale-to-width-down/268?cb=20261112225340",
-      "sell_price_source": "gzwitems.com",
       "numeric_values": {
         "weight": {
           "value": 5,
           "unit": "kg"
         }
       },
+      "sell_price_source": "gzwitems.com",
       "price_status": "verified",
       "price_source": "GZW wiki / game data"
     }
@@ -41360,6 +41400,13 @@
           "unit": "kg"
         }
       }
+    }
+  },
+  {
+    "dataset": "receiver",
+    "raw": {
+      "name": "SIG MCX Upper Receiver (Green)",
+      "id": "sig-mcx-upper-receiver-green"
     }
   },
   {
@@ -56616,7 +56663,7 @@
       "rank": 2,
       "category": "gas_blocks",
       "type": "Gas Block",
-      "buy_price": "$210.8"
+      "buy_price": "$210"
     }
   },
   {
@@ -63251,7 +63298,6 @@
       "sold_by": "Artisan R.1 after completing Artisan 's task Unlisted Flight",
       "buy_price": "$1,100",
       "manufacturer": "Heckler & Koch",
-      "accuracy": "0 MOA",
       "fire_rate": "500 RPM",
       "accepted_ammunition": "7.62x51mm AP (M61) 7.62x51mm FMJ (M80) 7.62x51mm FMJ (M80A1) 7.62x51mm HPBT 7.62x51mm Tracer (M62)",
       "fire_mode": "Single/Auto",
@@ -63261,15 +63307,16 @@
           "value": 0.8,
           "unit": "kg"
         },
-        "accuracy": {
-          "value": 0,
-          "unit": "moa"
-        },
         "fire_rate": {
           "value": 500,
           "unit": "rpm"
+        },
+        "accuracy": {
+          "value": 0,
+          "unit": "moa"
         }
       },
+      "accuracy": "0 MOA",
       "image": "https://gzw-data.dev/assets/items/firearms/IS_Firearm_G3.webp",
       "image_source": "matched-wiki-record"
     }
@@ -64573,6 +64620,15 @@
       },
       "image": "https://gzw-data.dev/assets/items/firearms/IS_Firearm_SigMcxGN.webp",
       "image_source": "matched-wiki-record"
+    }
+  },
+  {
+    "dataset": "weapons",
+    "raw": {
+      "name": "SIG MCX (Green)",
+      "id": "sig-mcx-green",
+      "image": "https://static.wikia.nocookie.net/gray-zone-warfare/images/2/2d/SIG_MCX_inspect.png/revision/latest?cb=20250617154913",
+      "image_source": "fandom-page"
     }
   },
   {
